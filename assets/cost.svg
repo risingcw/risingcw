@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140">
+<rect width="400" height="140" fill="#1a1b27" rx="5"/>
+<g font-family="Arial,sans-serif">
+<text x="24" y="34" fill="#70a5fd" font-size="18" font-weight="bold">GPU price comparison</text>
+<g font-size="13" fill="#b6c7ee"><text x="24" y="64">4090</text><text x="24" y="88">5090</text>
+<text x="299" y="64">$0.40 / h</text><text x="299" y="88">$0.48 / h</text></g>
+<rect x="75" y="54" width="170" height="11" fill="#70a5fd" rx="5"/><rect x="75" y="78" width="204" height="11" fill="#38bdae" rx="5"/>
+<text x="24" y="119" fill="#38bdae" font-size="13">Example rates · 20% more tokens/s to break even</text></g></svg>
